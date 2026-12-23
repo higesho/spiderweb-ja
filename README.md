@@ -25,6 +25,7 @@ Spiderweb Software とは関係ありません。
 | ジーンフォージ | Geneforge 2 | 公開中 | https://higesho.github.io/geneforge2-jp/ |
 | ジーンフォージ | Geneforge 3 | 公開中 | https://higesho.github.io/geneforge3-jp/ |
 | ジーンフォージ | Geneforge 4 | 公開中 | https://higesho.github.io/geneforge4-jp/ |
+| ジーンフォージ | Geneforge 5 | 公開中 | https://higesho.github.io/geneforge5-jp/ |
 
 どのパッチも、ゲームフォルダにファイルを置くだけで使え、ゲームのファイルは書き換えません。配布物には原作のプログラムやデータは入っていません。
 
