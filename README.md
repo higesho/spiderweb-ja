@@ -22,6 +22,7 @@ Spiderweb Software とは関係ありません。
 | アヴァドン | Avadon 2: The Corruption | 公開中（ベータ版） | https://higesho.github.io/avadon2-jp/ |
 | アヴァドン | Avadon 3: The Warborn | 公開中（ベータ版） | https://higesho.github.io/avadon3-tw-jp/ |
 | ジーンフォージ | Geneforge 1 - Mutagen | 公開中（ベータ版） | https://higesho.github.io/geneforge1-jp/ |
+| ジーンフォージ | Geneforge 2 | 公開中 | https://higesho.github.io/geneforge2-jp/ |
 
 どのパッチも、ゲームフォルダにファイルを置くだけで使え、ゲームのファイルは書き換えません。配布物には原作のプログラムやデータは入っていません。
 
